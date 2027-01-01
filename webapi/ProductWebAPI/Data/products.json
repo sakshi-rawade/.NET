@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 55000,
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Keyboard",
+    "price": 1500,
+    "category": "Accessories"
+  },
+  {
+    "id": 3,
+    "name": "Monitor",
+    "price": 1200,
+    "category": "Electronics"
+  },
+  {
+    "id": 4,
+    "name": "Mac Book",
+    "price": 150000,
+    "category": "IOS Device "
+  }
+]

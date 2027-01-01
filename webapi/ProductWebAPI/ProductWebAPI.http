@@ -1,0 +1,11 @@
+@ProductWebAPI_HostAddress = http://localhost:5230
+
+GET {{ProductWebAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ProductWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
